@@ -58,7 +58,7 @@ It was validated against nine distinct synthetic flight scenarios — normal fli
 - MATLAB R2021b or later
 - MATLAB Report Generator toolbox
 
-**Run it**
+**Run IT**
 ```
 1. Clone this repo
 2. Open EOTS_GUI.mlapp in MATLAB App Designer
